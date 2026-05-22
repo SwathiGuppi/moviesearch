@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineSearch | Discover Movies</title>
+    <meta name="description" content="Search for your favorite movies with CineSearch.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-film"></i>
+                Cine<span>Search</span>
+            </a>
+            <div class="search-wrapper">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <input type="text" id="search-input" placeholder="Search for movies, TV shows...">
+                <button class="clear-btn" id="clear-btn" aria-label="Clear search">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="hero" id="hero-section">
+            <div class="container hero-content">
+                <h1>Discover The Best Movies</h1>
+                <p>Explore thousands of movies and find your next favorite.</p>
+            </div>
+            <div class="hero-overlay"></div>
+        </section>
+
+        <section class="movies-section container">
+            <div class="section-header">
+                <h2 id="section-title">Trending Now</h2>
+            </div>
+            <div class="movies-grid" id="movies-grid">
+                <!-- Movie cards will be dynamically injected here -->
+            </div>
+            <div class="loader" id="loader">
+                <div class="spinner"></div>
+            </div>
+            <div class="error-message" id="error-message">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                <p id="error-text">Oops! Something went wrong.</p>
+            </div>
+            <div class="no-results" id="no-results">
+                <i class="fa-solid fa-video-slash"></i>
+                <p>No movies found. Try another search.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Movie Details Modal -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal" id="movie-modal">
+            <button class="close-modal" id="close-modal" aria-label="Close modal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="modal-content" id="modal-content">
+                <!-- Modal details will be dynamically injected here -->
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 CineSearch. Powered by TMDB API.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
